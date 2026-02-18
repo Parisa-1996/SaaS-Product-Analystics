@@ -3,7 +3,7 @@
 
 This project is a full end-to-end Product Analytics case study built around a fictional European B2B SaaS company.
 
-The goal of this project is to design a clean analytical framework that helps product, growth, and sales teams understand:
+The objective is to design a structured analytical framework that enables product, growth, and sales teams to understand:
 
 How users adopt the product
 
@@ -15,7 +15,7 @@ Which accounts are at risk of early churn
 
 The focus of this project is not reporting — it is decision support.
 
-2️⃣Business Problems
+2️⃣ Business Problems
 
 The core challenges identified:
 
@@ -35,7 +35,7 @@ Smaller accounts often churn due to slow time-to-value — not lack of features.
 
 Different dashboards tell conflicting stories due to inconsistent KPI definitions.
 
-3️⃣Project Objective
+3️⃣ Project Objective
 
 Design a unified Product Analytics framework that:
 
@@ -49,7 +49,7 @@ Enables executive-ready dashboards
 
 Supports cross-functional decision-making
 
-5️⃣ Analytical Approach
+4️⃣ Analytical Approach
 
 The project follows a structured flow:
 
@@ -69,11 +69,11 @@ deals
 
 geography
 
-activation logic layer
+Activation logic layer
 
 The architecture follows a Raw → Bronze → Silver layered approach.
 
-6️⃣ Core KPI Framework
+5️⃣ Core KPI Framework
 
 Below are the primary KPIs designed in this project:
 
@@ -96,7 +96,7 @@ Measures depth of engagement beyond logins.
 📌 Time-to-Value (TTV)
 
 Definition:
-Number of days between account creation and first meaningful activation milestone.
+Number of days between account creation and the first meaningful activation milestone.
 
 Why it matters:
 Directly linked to churn risk and onboarding efficiency.
@@ -122,7 +122,7 @@ Commercial signals
 Why it matters:
 Enables proactive Customer Success prioritization.
 
-7️⃣ Activation Framework
+6️⃣ Activation Framework
 
 A multi-signal activation model was designed combining:
 
@@ -134,7 +134,7 @@ Commercial engagement signals
 
 This approach avoids the common mistake of treating login activity as product value.
 
-8️⃣ Dashboard Structure
+7️⃣ Dashboard Structure
 
 The reporting layer is structured into decision-oriented views:
 
@@ -148,7 +148,7 @@ Account Health Dashboard – Risk identification
 
 Each dashboard answers a specific business question.
 
-9️⃣ Key Insights Enabled
+8️⃣ Key Insights Enabled
 
 This framework enables teams to:
 
@@ -162,7 +162,7 @@ Prioritize high-risk accounts
 
 Align product and sales around shared definitions
 
-🔟 Technical Stack
+9️⃣ Technical Stack
 
 SQL (data modeling & transformation)
 
@@ -171,38 +171,4 @@ Dimensional modeling (star schema principles)
 BI layer (Power BI / similar)
 
 KPI design & metric standardization
-
-Business-first analytics framework
-
-1️⃣1️⃣ What This Project Demonstrates
-
-This project demonstrates:
-
-Ability to translate business ambiguity into measurable KPIs
-
-Structured dimensional modeling
-
-Advanced metric design (activation & health logic)
-
-Cross-functional thinking (Product + Sales + Growth)
-
-Executive-level dashboard storytelling
-
-Decision-oriented analytics mindset
-
-
-
-
-1️⃣3️⃣ Reusability
-
-The analytical structure built here is reusable across:
-
-Other SaaS products
-
-PLG companies
-
-Subscription businesses
-
-Marketplace platforms
-
 
